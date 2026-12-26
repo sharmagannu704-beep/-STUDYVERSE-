@@ -1,0 +1,9 @@
+{
+  "name": "STUDYVERSE",
+  "short_name": "STUDYVERSE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff5d2",
+  "theme_color": "#fff2bd",
+  "description": "Your learning universe"
+}
